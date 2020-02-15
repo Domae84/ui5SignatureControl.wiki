@@ -1,1 +1,1 @@
-Welcome to the ui5SignatureControl wiki!
+https://fancysignature.myjetbrains.com/youtrack
